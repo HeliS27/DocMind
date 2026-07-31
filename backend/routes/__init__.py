@@ -1,0 +1,1 @@
+# DocMind Routes Package

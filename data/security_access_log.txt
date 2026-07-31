@@ -1,0 +1,15 @@
+TECHCORP IT DEPARTMENT — DIGITAL ACCESS AUDIT REPORT
+Date Range: July 28, 2026 (18:00 - 23:59)
+Prepared By: IT Security Team (Auto-Generated)
+
+VAULT ROOM DIGITAL SECURITY SYSTEM:
+- Vault electronic lock was disengaged at 22:11 PM using Keycard ID: MKD-0447 (assigned to Mark Davis).
+- Vault door remained open for 4 minutes and 22 seconds (22:11 - 22:15).
+- Vault was re-sealed at 22:15 PM (auto-lock engaged).
+
+NETWORK ACTIVITY:
+- Lisa Ray's workstation (Floor 4, Desk 4-12): Active session from 18:32 to 22:28. No anomalies.
+- Mark Davis's workstation (Floor 3, Desk 3-08): Last login at 19:15, session idle from 20:30 onward. No activity after 20:30.
+
+CCTV NOTE:
+- CCTV Camera 7 (Vault Corridor) was offline from 21:55 to 22:20 due to a scheduled firmware update. This update was added to the maintenance calendar 3 days prior by user "MDavis_IT" (Mark Davis's IT account). Investigation recommended.

@@ -1,0 +1,88 @@
+# ---------------------------------------------------------------------------
+# Secrets — NEVER commit these
+# ---------------------------------------------------------------------------
+# .env holds the live GEMINI_API_KEY and JWT_SECRET.
+# Commit .env.example instead (same keys, blank values).
+.env
+.env.local
+*.pem
+*.key
+
+# ---------------------------------------------------------------------------
+# Virtual environment
+# ---------------------------------------------------------------------------
+venv/
+env/
+ENV/
+.venv/
+
+# ---------------------------------------------------------------------------
+# Python bytecode & build artifacts
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ---------------------------------------------------------------------------
+# Databases — generated at runtime, recreated automatically on first start
+# ---------------------------------------------------------------------------
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+docmind.db
+tests/test_docmind.db
+
+# ---------------------------------------------------------------------------
+# Test & tooling caches
+# ---------------------------------------------------------------------------
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+.tox/
+.mypy_cache/
+.ruff_cache/
+
+# ---------------------------------------------------------------------------
+# Browser automation / debug output
+# ---------------------------------------------------------------------------
+.playwright-mcp/
+playwright-report/
+test-results/
+
+# Ad-hoc screenshots dropped in the project root during debugging.
+# NOTE: deliberately scoped to the root with a leading slash — the sample
+# evidence images in data/ MUST stay tracked.
+/*.png
+/*.jpg
+/*.jpeg
+
+# ---------------------------------------------------------------------------
+# Editor / OS noise
+# ---------------------------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------------------------------------------------------------------------
+# Streamlit local config
+# ---------------------------------------------------------------------------
+.streamlit/secrets.toml
+
+# ---------------------------------------------------------------------------
+# Scratch files
+# ---------------------------------------------------------------------------
+*.log
+*.tmp
+scratch/
+tmp/

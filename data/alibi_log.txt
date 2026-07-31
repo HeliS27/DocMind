@@ -1,0 +1,19 @@
+TECHCORP HQ — BUILDING SECURITY SYSTEM
+AUTOMATED KEYCARD ACCESS LOG
+Date: July 28, 2026
+Generated: July 29, 2026 01:00 AM (Auto-Export)
+
+TIME        | BADGE HOLDER    | ACTION         | ACCESS POINT
+------------|-----------------|----------------|---------------------------
+18:30       | Lisa Ray        | BADGE IN       | Main Entrance (Floor 1)
+19:00       | Mark Davis      | BADGE IN       | Main Entrance (Floor 1)
+21:45       | Mark Davis      | BADGE OUT      | Main Gate (Floor 1)
+22:08       | Mark Davis      | BADGE IN       | Side Entrance B (Floor 1)
+22:10       | Mark Davis      | BADGE IN       | Corridor B — Vault Wing
+22:17       | Mark Davis      | BADGE OUT      | Emergency Exit C (Floor 1)
+22:30       | Lisa Ray        | BADGE OUT      | Main Gate (Floor 1)
+
+NOTES:
+- Mark Davis badged out at 21:45 but re-entered the building at 22:08 through Side Entrance B, which is a lesser-monitored access point near the loading docks.
+- Mark Davis accessed Corridor B (Vault Wing) at 22:10, which requires Level-3 keycard clearance.
+- No other Level-3 badge holders accessed Corridor B between 20:00 and 23:00.
